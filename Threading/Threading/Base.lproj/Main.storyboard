@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="11D-FI-oRQ">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="Threading" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="coj-Qn-Vbf">
+                                <rect key="frame" x="0.0" y="507" width="393" height="291"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </tableView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="VJH-LV-hPu">
+                                <rect key="frame" x="30" y="188" width="333" height="289"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="289" id="UN6-Ne-FCA"/>
+                                    <constraint firstAttribute="width" constant="333" id="eGD-Qg-kv2"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="coj-Qn-Vbf" firstAttribute="top" secondItem="VJH-LV-hPu" secondAttribute="bottom" constant="30" id="Eg4-Sx-dvl"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="VJH-LV-hPu" secondAttribute="trailing" constant="30" id="H3t-GO-dCe"/>
+                            <constraint firstItem="coj-Qn-Vbf" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="335" id="Xiq-ik-ELs"/>
+                            <constraint firstItem="VJH-LV-hPu" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="30" id="cU8-Ss-Qzk"/>
+                            <constraint firstAttribute="bottomMargin" secondItem="coj-Qn-Vbf" secondAttribute="bottom" constant="-14" id="i44-90-eQd"/>
+                            <constraint firstItem="coj-Qn-Vbf" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="iK2-F8-0lu"/>
+                            <constraint firstItem="coj-Qn-Vbf" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="o3b-42-kwQ"/>
+                            <constraint firstAttribute="bottom" secondItem="coj-Qn-Vbf" secondAttribute="bottom" id="oFt-7I-Bck"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="uuC-B1-c5L"/>
+                    <connections>
+                        <outlet property="imageView" destination="VJH-LV-hPu" id="jf5-mj-cRI"/>
+                        <outlet property="tableView" destination="coj-Qn-Vbf" id="hx6-CF-lrx"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1066.4122137404579" y="110.56338028169014"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="nnv-9S-MSA">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="11D-FI-oRQ" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="LaT-a5-1lX">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="rsE-Qh-S2v"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="EnC-iY-5ma" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="139.69465648854961" y="110.56338028169014"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
